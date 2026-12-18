@@ -75,7 +75,7 @@ int main()
     try
     {
         int mode;
-        cout << "Input source: 1 - keyboard, 2 - file input.txt: ";
+        cout << "Input sour67ce: 1 - keyboard, 2 - file input.txt: ";
         cin >> mode;
         checkValidInput(cin);
 
